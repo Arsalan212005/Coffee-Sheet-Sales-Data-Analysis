@@ -12,7 +12,7 @@ select sum(money) from coffee_sheet;
 select coffee_name, count(money) as purchase_count from coffee_sheet
 group by coffee_name
 order by  count(money) desc limit 3;
---Answer= 1. Americano with milk with 824 count.
+--Answer= 1. Americano with milk with 866 count.
      --2. latte with 806 count.
 	 --3. Americano with 593 count.
 
